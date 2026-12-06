@@ -9,4 +9,4 @@ def multi(a, b) :
 print(add(1,2))
 print(sub(2,1))
 print(div(10,2))
-print(multi(4,3))
+print(multi(4,2))
